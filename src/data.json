@@ -14,7 +14,7 @@
         "phone": "+1-555-0100",
         "email": "s.johnson@cityhospital.com",
         "consultationFee": 200,
-        "feedback": [
+        "reviews": [
           {
             "patientName": "John D.",
             "rating": 5,
@@ -58,7 +58,7 @@
         "phone": "+1-555-0200",
         "email": "m.chen@childrenscenter.com",
         "consultationFee": 180,
-        "feedback": [
+        "reviews": [
           {
             "patientName": "Linda M.",
             "rating": 5,
@@ -102,7 +102,7 @@
         "phone": "+1-555-0300",
         "email": "e.rodriguez@skincare.com",
         "consultationFee": 250,
-        "feedback": [
+        "reviews": [
           {
             "patientName": "Anna L.",
             "rating": 5,
@@ -146,7 +146,7 @@
         "phone": "+1-555-0400",
         "email": "j.wilson@orthocenter.com",
         "consultationFee": 300,
-        "feedback": [
+        "reviews": [
           {
             "patientName": "Mike B.",
             "rating": 5,
@@ -190,7 +190,7 @@
         "phone": "+1-555-0500",
         "email": "a.taylor@mentalhealth.com",
         "consultationFee": 220,
-        "feedback": [
+        "reviews": [
           {
             "patientName": "Sarah K.",
             "rating": 5,
@@ -234,7 +234,7 @@
         "phone": "+1-555-0600",
         "email": "r.kim@neuro.com",
         "consultationFee": 280,
-        "feedback": [
+        "reviews": [
           {
             "patientName": "Helen F.",
             "rating": 5,
@@ -278,7 +278,7 @@
         "phone": "+1-555-0700",
         "email": "l.garcia@womenshealth.com",
         "consultationFee": 190,
-        "feedback": [
+        "reviews": [
           {
             "patientName": "Rachel A.",
             "rating": 5,
@@ -322,7 +322,7 @@
         "phone": "+1-555-0800",
         "email": "d.brown@endocrine.com",
         "consultationFee": 260,
-        "feedback": [
+        "reviews": [
           {
             "patientName": "Carol W.",
             "rating": 5,
@@ -366,7 +366,7 @@
         "phone": "+1-555-0900",
         "email": "j.white@eyecare.com",
         "consultationFee": 210,
-        "feedback": [
+        "reviews": [
           {
             "patientName": "Richard M.",
             "rating": 5,
@@ -410,7 +410,7 @@
         "phone": "+1-555-1000",
         "email": "k.martinez@emergency.com",
         "consultationFee": 150,
-        "feedback": [
+        "reviews": [
           {
             "patientName": "Angela P.",
             "rating": 5,

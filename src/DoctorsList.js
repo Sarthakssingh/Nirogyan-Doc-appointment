@@ -1,4 +1,5 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
+import { useState, useEffect } from 'react';
 import { Star, MapPin, Phone, Mail, Calendar, DollarSign, AlertCircle } from 'lucide-react';
 import data from './data.json';
 import { useNavigate } from 'react-router-dom';
