@@ -1,0 +1,444 @@
+{
+    "doctors": [
+      {
+        "doctorId": "DOC-001",
+        "name": "Dr. Sarah Johnson",
+        "image":"https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=400&fit=crop&crop=face&auto=format",
+        "specialty": "Cardiology",
+        "degree": "MD - Harvard Medical School",
+        "experience": 12,
+        "rating": 4.8,
+        "totalReviews": 156,
+        "hospital": "City General Hospital",
+        "location": "New York, NY",
+        "phone": "+1-555-0100",
+        "email": "s.johnson@cityhospital.com",
+        "consultationFee": 200,
+        "feedback": [
+          {
+            "patientName": "John D.",
+            "rating": 5,
+            "comment": "Excellent doctor, very thorough and caring. Explained everything clearly.",
+            "date": "2024-07-15"
+          },
+          {
+            "patientName": "Maria S.",
+            "rating": 4,
+            "comment": "Great experience, though the wait time was a bit long.",
+            "date": "2024-07-10"
+          },
+          {
+            "patientName": "Robert K.",
+            "rating": 5,
+            "comment": "Dr. Johnson saved my life. Her expertise in cardiology is outstanding.",
+            "date": "2024-07-05"
+          }
+        ],
+        "availability": {
+          "monday": ["09:00", "10:00", "11:00", "14:00", "15:00"],
+          "tuesday": ["10:00", "11:00", "13:00", "14:00", "16:00"],
+          "wednesday": ["09:00", "10:00", "15:00", "16:00"],
+          "thursday": ["11:00", "13:00", "14:00", "15:00"],
+          "friday": ["09:00", "10:00", "11:00"],
+          "saturday": [],
+          "sunday": []
+        }
+      },
+      {
+        "doctorId": "DOC-002",
+        "name": "Dr. Michael Chen",
+        "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop&crop=face&auto=format",
+        "specialty": "Pediatrics",
+        "degree": "MD, PhD - Johns Hopkins University",
+        "experience": 8,
+        "rating": 4.9,
+        "totalReviews": 203,
+        "hospital": "Children's Medical Center",
+        "location": "Los Angeles, CA",
+        "phone": "+1-555-0200",
+        "email": "m.chen@childrenscenter.com",
+        "consultationFee": 180,
+        "feedback": [
+          {
+            "patientName": "Linda M.",
+            "rating": 5,
+            "comment": "Amazing with kids! My daughter felt comfortable immediately.",
+            "date": "2024-07-20"
+          },
+          {
+            "patientName": "James P.",
+            "rating": 5,
+            "comment": "Very knowledgeable and patient. Highly recommend for children.",
+            "date": "2024-07-18"
+          },
+          {
+            "patientName": "Susan T.",
+            "rating": 4,
+            "comment": "Good doctor, but booking appointments can be challenging.",
+            "date": "2024-07-12"
+          }
+        ],
+        "availability": {
+          "monday": ["08:00", "09:00", "10:00", "13:00", "14:00"],
+          "tuesday": ["09:00", "10:00", "11:00", "15:00", "16:00"],
+          "wednesday": ["08:00", "09:00", "14:00", "15:00", "16:00"],
+          "thursday": ["10:00", "11:00", "13:00", "14:00"],
+          "friday": ["08:00", "09:00", "10:00", "11:00"],
+          "saturday": ["09:00", "10:00", "11:00"],
+          "sunday": []
+        }
+      },
+      {
+        "doctorId": "DOC-003",
+        "name": "Dr. Emily Rodriguez",
+        "image": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=400&h=400&fit=crop&crop=face&auto=format",
+        "specialty": "Dermatology",
+        "degree": "MD - Stanford Medical School",
+        "experience": 15,
+        "rating": 4.7,
+        "totalReviews": 89,
+        "hospital": "Skin Care Institute",
+        "location": "Miami, FL",
+        "phone": "+1-555-0300",
+        "email": "e.rodriguez@skincare.com",
+        "consultationFee": 250,
+        "feedback": [
+          {
+            "patientName": "Anna L.",
+            "rating": 5,
+            "comment": "Solved my skin problems that other doctors couldn't. Truly expert!",
+            "date": "2024-07-22"
+          },
+          {
+            "patientName": "David R.",
+            "rating": 4,
+            "comment": "Professional and thorough, though quite expensive.",
+            "date": "2024-07-14"
+          },
+          {
+            "patientName": "Kelly W.",
+            "rating": 5,
+            "comment": "Excellent bedside manner and great results with my treatment.",
+            "date": "2024-07-08"
+          }
+        ],
+        "availability": {
+          "monday": ["10:00", "11:00", "14:00", "15:00", "16:00"],
+          "tuesday": ["09:00", "10:00", "11:00", "13:00"],
+          "wednesday": ["14:00", "15:00", "16:00", "17:00"],
+          "thursday": ["09:00", "10:00", "11:00", "14:00", "15:00"],
+          "friday": ["10:00", "11:00", "13:00", "14:00"],
+          "saturday": [],
+          "sunday": []
+        }
+      },
+      {
+        "doctorId": "DOC-004",
+        "name": "Dr. James Wilson",
+        "image": "https://images.unsplash.com/photo-1594824388853-9e5faa5dcd24?w=400&h=400&fit=crop&crop=face&auto=format",
+        "specialty": "Orthopedics",
+        "degree": "MD - Mayo Clinic College of Medicine",
+        "experience": 20,
+        "rating": 4.6,
+        "totalReviews": 134,
+        "hospital": "Orthopedic Sports Medicine Center",
+        "location": "Chicago, IL",
+        "phone": "+1-555-0400",
+        "email": "j.wilson@orthocenter.com",
+        "consultationFee": 300,
+        "feedback": [
+          {
+            "patientName": "Mike B.",
+            "rating": 5,
+            "comment": "Fixed my knee injury perfectly. Back to playing sports!",
+            "date": "2024-07-25"
+          },
+          {
+            "patientName": "Jennifer H.",
+            "rating": 4,
+            "comment": "Very experienced, but consultation felt rushed.",
+            "date": "2024-07-19"
+          },
+          {
+            "patientName": "Tom G.",
+            "rating": 5,
+            "comment": "Outstanding surgeon. Recovery went better than expected.",
+            "date": "2024-07-11"
+          }
+        ],
+        "availability": {
+          "monday": ["08:00", "11:00", "13:00", "14:00"],
+          "tuesday": ["09:00", "10:00", "15:00", "16:00"],
+          "wednesday": ["08:00", "09:00", "13:00", "14:00", "15:00"],
+          "thursday": ["10:00", "11:00", "14:00", "15:00"],
+          "friday": ["08:00", "09:00", "10:00"],
+          "saturday": [],
+          "sunday": []
+        }
+      },
+      {
+        "doctorId": "DOC-005",
+        "name": "Dr. Amanda Taylor",
+        "image":  "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&h=400&fit=crop&crop=face&auto=format",
+        "specialty": "Psychiatry",
+        "degree": "MD, PhD - Yale School of Medicine",
+        "experience": 10,
+        "rating": 4.9,
+        "totalReviews": 167,
+        "hospital": "Mental Health Wellness Center",
+        "location": "Seattle, WA",
+        "phone": "+1-555-0500",
+        "email": "a.taylor@mentalhealth.com",
+        "consultationFee": 220,
+        "feedback": [
+          {
+            "patientName": "Sarah K.",
+            "rating": 5,
+            "comment": "Life-changing therapy sessions. Dr. Taylor is incredibly empathetic.",
+            "date": "2024-07-23"
+          },
+          {
+            "patientName": "Mark D.",
+            "rating": 5,
+            "comment": "Helped me through my depression. Cannot recommend enough.",
+            "date": "2024-07-16"
+          },
+          {
+            "patientName": "Lisa M.",
+            "rating": 4,
+            "comment": "Good therapist, though getting appointments can take time.",
+            "date": "2024-07-09"
+          }
+        ],
+        "availability": {
+          "monday": ["10:00", "11:00", "14:00", "15:00", "16:00", "17:00"],
+          "tuesday": ["09:00", "10:00", "11:00", "15:00", "16:00", "17:00"],
+          "wednesday": ["14:00", "15:00", "16:00", "17:00"],
+          "thursday": ["09:00", "10:00", "11:00", "14:00", "15:00"],
+          "friday": ["10:00", "11:00", "14:00", "15:00"],
+          "saturday": [],
+          "sunday": []
+        }
+      },
+      {
+        "doctorId": "DOC-006",
+        "name": "Dr. Robert Kim",
+        "image": "https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?w=400&h=400&fit=crop&crop=face&auto=format",
+        "specialty": "Neurology",
+        "degree": "MD - University of Pennsylvania",
+        "experience": 18,
+        "rating": 4.8,
+        "totalReviews": 92,
+        "hospital": "Neurological Institute",
+        "location": "Boston, MA",
+        "phone": "+1-555-0600",
+        "email": "r.kim@neuro.com",
+        "consultationFee": 280,
+        "feedback": [
+          {
+            "patientName": "Helen F.",
+            "rating": 5,
+            "comment": "Brilliant neurologist. Diagnosed my condition when others couldn't.",
+            "date": "2024-07-21"
+          },
+          {
+            "patientName": "Peter J.",
+            "rating": 5,
+            "comment": "Very thorough examination and clear explanations.",
+            "date": "2024-07-13"
+          },
+          {
+            "patientName": "Mary C.",
+            "rating": 4,
+            "comment": "Knowledgeable doctor, but office staff could be more helpful.",
+            "date": "2024-07-06"
+          }
+        ],
+        "availability": {
+          "monday": ["09:00", "10:00", "13:00", "14:00", "15:00"],
+          "tuesday": ["08:00", "11:00", "14:00", "15:00"],
+          "wednesday": ["09:00", "10:00", "11:00", "16:00"],
+          "thursday": ["08:00", "09:00", "13:00", "14:00", "15:00"],
+          "friday": ["10:00", "11:00", "13:00"],
+          "saturday": [],
+          "sunday": []
+        }
+      },
+      {
+        "doctorId": "DOC-007",
+        "name": "Dr. Lisa Garcia",
+        "image": "https://images.unsplash.com/photo-1637059824899-a441006a6875?w=400&h=400&fit=crop&crop=face&auto=format",
+        "specialty": "Gynecology",
+        "degree": "MD - UCLA Medical School",
+        "experience": 14,
+        "rating": 4.7,
+        "totalReviews": 178,
+        "hospital": "Women's Health Center",
+        "location": "San Francisco, CA",
+        "phone": "+1-555-0700",
+        "email": "l.garcia@womenshealth.com",
+        "consultationFee": 190,
+        "feedback": [
+          {
+            "patientName": "Rachel A.",
+            "rating": 5,
+            "comment": "Wonderful doctor who makes you feel comfortable and heard.",
+            "date": "2024-07-24"
+          },
+          {
+            "patientName": "Emma T.",
+            "rating": 4,
+            "comment": "Good care, but sometimes running behind schedule.",
+            "date": "2024-07-17"
+          },
+          {
+            "patientName": "Nicole R.",
+            "rating": 5,
+            "comment": "Excellent prenatal care throughout my pregnancy.",
+            "date": "2024-07-10"
+          }
+        ],
+        "availability": {
+          "monday": ["08:00", "09:00", "10:00", "14:00", "15:00"],
+          "tuesday": ["09:00", "11:00", "13:00", "15:00", "16:00"],
+          "wednesday": ["08:00", "10:00", "11:00", "14:00"],
+          "thursday": ["09:00", "10:00", "13:00", "14:00", "15:00"],
+          "friday": ["08:00", "09:00", "11:00", "13:00"],
+          "saturday": ["09:00", "10:00"],
+          "sunday": []
+        }
+      },
+      {
+        "doctorId": "DOC-008",
+        "name": "Dr. David Brown",
+        "image": "https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=400&h=400&fit=crop&crop=face&auto=format",
+        "specialty": "Endocrinology",
+        "degree": "MD - Duke University School of Medicine",
+        "experience": 16,
+        "rating": 4.6,
+        "totalReviews": 118,
+        "hospital": "Diabetes & Endocrine Center",
+        "location": "Houston, TX",
+        "phone": "+1-555-0800",
+        "email": "d.brown@endocrine.com",
+        "consultationFee": 260,
+        "feedback": [
+          {
+            "patientName": "Carol W.",
+            "rating": 5,
+            "comment": "Helped me manage my diabetes effectively. Very knowledgeable.",
+            "date": "2024-07-26"
+          },
+          {
+            "patientName": "Steve L.",
+            "rating": 4,
+            "comment": "Good doctor, but explanations could be more patient-friendly.",
+            "date": "2024-07-18"
+          },
+          {
+            "patientName": "Patricia N.",
+            "rating": 5,
+            "comment": "Finally found a doctor who understands thyroid issues!",
+            "date": "2024-07-12"
+          }
+        ],
+        "availability": {
+          "monday": ["09:00", "10:00", "11:00", "14:00", "15:00"],
+          "tuesday": ["08:00", "09:00", "13:00", "14:00", "16:00"],
+          "wednesday": ["10:00", "11:00", "15:00", "16:00"],
+          "thursday": ["08:00", "09:00", "10:00", "14:00"],
+          "friday": ["09:00", "10:00", "11:00", "13:00", "14:00"],
+          "saturday": [],
+          "sunday": []
+        }
+      },
+      {
+        "doctorId": "DOC-009",
+        "name": "Dr. Jennifer White",
+        "image":  "https://images.unsplash.com/photo-1584467735871-8b5c7b6e6a8e?w=400&h=400&fit=crop&crop=face&auto=format",
+        "specialty": "Ophthalmology",
+        "degree": "MD - Northwestern University",
+        "experience": 11,
+        "rating": 4.8,
+        "totalReviews": 145,
+        "hospital": "Eye Care Specialists",
+        "location": "Denver, CO",
+        "phone": "+1-555-0900",
+        "email": "j.white@eyecare.com",
+        "consultationFee": 210,
+        "feedback": [
+          {
+            "patientName": "Richard M.",
+            "rating": 5,
+            "comment": "Excellent eye surgeon. My cataract surgery went perfectly.",
+            "date": "2024-07-25"
+          },
+          {
+            "patientName": "Dorothy K.",
+            "rating": 5,
+            "comment": "Very gentle and professional. Great with nervous patients.",
+            "date": "2024-07-20"
+          },
+          {
+            "patientName": "Frank H.",
+            "rating": 4,
+            "comment": "Good results, though the office could use better organization.",
+            "date": "2024-07-15"
+          }
+        ],
+        "availability": {
+          "monday": ["08:00", "09:00", "10:00", "13:00", "14:00"],
+          "tuesday": ["09:00", "10:00", "11:00", "15:00"],
+          "wednesday": ["08:00", "11:00", "14:00", "15:00", "16:00"],
+          "thursday": ["09:00", "10:00", "13:00", "14:00"],
+          "friday": ["08:00", "09:00", "10:00", "11:00"],
+          "saturday": [],
+          "sunday": []
+        }
+      },
+      {
+        "doctorId": "DOC-010",
+        "name": "Dr. Kevin Martinez",
+        "image": "https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=400&h=400&fit=crop&crop=face&auto=format",
+        "specialty": "Emergency Medicine",
+        "degree": "MD - University of Michigan",
+        "experience": 9,
+        "rating": 4.5,
+        "totalReviews": 201,
+        "hospital": "Metro Emergency Hospital",
+        "location": "Phoenix, AZ",
+        "phone": "+1-555-1000",
+        "email": "k.martinez@emergency.com",
+        "consultationFee": 150,
+        "feedback": [
+          {
+            "patientName": "Angela P.",
+            "rating": 5,
+            "comment": "Quick thinking and excellent care during my emergency visit.",
+            "date": "2024-07-27"
+          },
+          {
+            "patientName": "Carlos R.",
+            "rating": 4,
+            "comment": "Professional under pressure, though very busy environment.",
+            "date": "2024-07-22"
+          },
+          {
+            "patientName": "Melissa J.",
+            "rating": 5,
+            "comment": "Calm and reassuring during a scary situation. Thank you!",
+            "date": "2024-07-19"
+          }
+        ],
+        "availability": {
+          "monday": ["06:00", "07:00", "18:00", "19:00", "20:00"],
+          "tuesday": ["06:00", "07:00", "18:00", "19:00", "20:00"],
+          "wednesday": ["06:00", "07:00", "18:00", "19:00", "20:00"],
+          "thursday": ["06:00", "07:00", "18:00", "19:00", "20:00"],
+          "friday": ["06:00", "07:00", "18:00", "19:00", "20:00"],
+          "saturday": ["08:00", "09:00", "10:00", "18:00", "19:00"],
+          "sunday": ["08:00", "09:00", "10:00", "18:00", "19:00"]
+        }
+      }
+    ]
+  }
